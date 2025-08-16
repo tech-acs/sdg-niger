@@ -1,0 +1,39 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2000,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTBIOPHA,562,T_PER_HA,2025-03-21T00:00:00,2020,39.54
+2010,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTBIOPHA,562,T_PER_HA,2025-03-21T00:00:00,2020,38.93
+2015,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTBIOPHA,562,T_PER_HA,2025-03-21T00:00:00,2020,38.59
+2016,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTBIOPHA,562,T_PER_HA,2025-03-21T00:00:00,2020,38.51
+2017,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTBIOPHA,562,T_PER_HA,2025-03-21T00:00:00,2020,38.44
+2018,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTBIOPHA,562,T_PER_HA,2025-03-21T00:00:00,2020,38.36
+2019,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTBIOPHA,562,T_PER_HA,2025-03-21T00:00:00,2020,38.28
+2020,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTBIOPHA,562,T_PER_HA,2025-03-21T00:00:00,2020,38.2
+2000,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2005,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2010,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2015,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2016,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2017,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2018,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2019,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2020,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2021,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2022,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2023,A,3,No certified forest area,No data on certified forest area in the FSC and PEFC records,AG_LND_FRSTCERT,562,HA,2025-03-21T00:00:00,2023,0.0
+2010,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTCHG,562,PT,2025-03-21T00:00:00,2010-2020,-0.98
+2020,A,0,Officially reported data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTCHG,562,PT,2025-03-21T00:00:00,2010-2020,-1.08
+2000,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTMGT,562,PT,2025-03-21T00:00:00,2020,19.27
+2010,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTMGT,562,PT,2025-03-21T00:00:00,2020,19.27
+2015,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTMGT,562,PT,2025-03-21T00:00:00,2020,19.27
+2016,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTMGT,562,PT,2025-03-21T00:00:00,2020,19.27
+2017,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTMGT,562,PT,2025-03-21T00:00:00,2020,19.27
+2018,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTMGT,562,PT,2025-03-21T00:00:00,2020,19.27
+2019,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTMGT,562,PT,2025-03-21T00:00:00,2020,19.27
+2020,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTMGT,562,PT,2025-03-21T00:00:00,2020,19.27
+2000,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTPRCT,562,PT,2025-03-21T00:00:00,2020,19.27
+2010,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTPRCT,562,PT,2025-03-21T00:00:00,2020,19.27
+2015,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTPRCT,562,PT,2025-03-21T00:00:00,2020,19.27
+2016,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTPRCT,562,PT,2025-03-21T00:00:00,2020,19.27
+2017,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTPRCT,562,PT,2025-03-21T00:00:00,2020,19.27
+2018,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTPRCT,562,PT,2025-03-21T00:00:00,2020,19.27
+2019,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTPRCT,562,PT,2025-03-21T00:00:00,2020,19.27
+2020,A,0,Official country data,FAO. Global Forest Resources Assessment 2020,AG_LND_FRSTPRCT,562,PT,2025-03-21T00:00:00,2020,19.27

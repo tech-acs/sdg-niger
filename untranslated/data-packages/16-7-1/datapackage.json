@@ -1,0 +1,166 @@
+{
+  "resources": [
+    {
+      "path": "data.csv",
+      "name": "data",
+      "profile": "tabular-data-resource",
+      "scheme": "file",
+      "format": "csv",
+      "hashing": "md5",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "Year",
+            "type": "integer"
+          },
+          {
+            "name": "OBS_STATUS",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "A",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "UNIT_MULT",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "0",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "COMMENT_OBS",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Unicameral: (National Assembly), No Committee, The National Assembly was dissolved in July 2023 and the establishment of a transitional parliament has been announced thus data reflects information before the dissolution of the parliament.",
+                "Unicameral: (National Assembly), No Age Data, Data valid as of 1 Jan of given year",
+                "Unicameral: (National Assembly), The National Assembly was dissolved in July 2023 and the establishment of a transitional parliament has been announced thus data reflects information before the dissolution of the parliament.",
+                "Unicameral: (National Assembly), Data valid as of 1 Jan of given year",
+                "Unicameral: (National Assembly); no functioning parliament on 1 Jan 2025",
+                "Unicameral: (National Assembly), Data valid as of 1 Jan of given year - No functioning parliament",
+                "Unicameral: (National Assembly), Data valid as of 1 Jan of given year, based on available age data collected after each election",
+                "Unicameral: (National Assembly), Data valid as of 1 Jan of given year; population figures used from United Nations Population Division - World Population Prospects to calculate ratios; the ratio can be interpreted as follows:  \n-\t0 means no representation",
+                "84 - Public administration and defence; compulsory social security",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "SOURCE_DETAIL",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "Inter-Parliamentary Union (IPU), Parline Database",
+                "LFS - National Survey on Employment and the Informal Sector",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "SERIES",
+            "type": "string"
+          },
+          {
+            "name": "REF_AREA",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "562",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "SEX",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "_X",
+                "M",
+                "None",
+                "F",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "AGE",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "_X",
+                "_U",
+                "Y_GE46",
+                "Y0T45",
+                "None",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "OCCUPATION",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "None",
+                "AGG_PSP",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "COMPOSITE_BREAKDOWN",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "PC_GEN_EQU",
+                "PC_DEFENCE",
+                "PC_FINANCE",
+                "PC_HUM_RIGH",
+                "PC_FOR_AFF",
+                "None",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "UNIT_MEASURE",
+            "type": "string"
+          },
+          {
+            "name": "DATA_LAST_UPDATE",
+            "type": "string"
+          },
+          {
+            "name": "TIME_DETAIL",
+            "type": "string",
+            "constraints": {
+              "enum": [
+                "2024",
+                "2025",
+                "2021",
+                "2023",
+                "2017",
+                ""
+              ]
+            }
+          },
+          {
+            "name": "Value",
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ],
+  "profile": "data-package",
+  "name": "16-7-1",
+  "title": "Proportions of positions in national and local institutions, including (a) the legislatures; (b) the public service; and (c) the judiciary, compared to national distributions, by sex, age, persons with disabilities and population groups"
+}

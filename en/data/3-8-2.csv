@@ -1,0 +1,7 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2005,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Enquete harmonisee sur les conditions de vie des menages 2017/2018,SH_XPD_EARN10,562,PT,2024-12-03T00:00:00,2018,3.74
+2011,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Enquete harmonisee sur les conditions de vie des menages 2017/2018,SH_XPD_EARN10,562,PT,2024-12-03T00:00:00,2018,6.63
+2018,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Enquete harmonisee sur les conditions de vie des menages 2017/2018,SH_XPD_EARN10,562,PT,2024-12-03T00:00:00,2018,6.52
+2005,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Enquete harmonisee sur les conditions de vie des menages 2017/2018,SH_XPD_EARN25,562,PT,2024-12-03T00:00:00,2018,0.17
+2011,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Enquete harmonisee sur les conditions de vie des menages 2017/2018,SH_XPD_EARN25,562,PT,2024-12-03T00:00:00,2018,1.86
+2018,A,0,"Survey-based estimate, using household total consumption expenditure in the denominator",Enquete harmonisee sur les conditions de vie des menages 2017/2018,SH_XPD_EARN25,562,PT,2024-12-03T00:00:00,2018,0.91

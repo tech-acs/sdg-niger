@@ -1,0 +1,16 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,SEX,AGE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+2011,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,None,Y15T24,PT,2025-03-15T00:00:00,2022,19.43
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,None,Y15T24,PT,2025-03-15T00:00:00,2022,25.2
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,None,Y15T24,PT,2025-03-15T00:00:00,2022,68.66
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,None,Y15T24,PT,2025-03-15T00:00:00,2022,24.26
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,None,Y15T24,PT,2025-03-15T00:00:00,2022,15.66
+2011,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,F,Y15T24,PT,2025-03-15T00:00:00,2022,30.57
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,F,Y15T24,PT,2025-03-15T00:00:00,2022,36.55
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,F,Y15T24,PT,2025-03-15T00:00:00,2022,77.21
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,F,Y15T24,PT,2025-03-15T00:00:00,2022,35.3
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,F,Y15T24,PT,2025-03-15T00:00:00,2022,22.04
+2011,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,M,Y15T24,PT,2025-03-15T00:00:00,2022,6.27
+2014,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,M,Y15T24,PT,2025-03-15T00:00:00,2022,13.85
+2017,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,M,Y15T24,PT,2025-03-15T00:00:00,2022,56.94
+2019,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,M,Y15T24,PT,2025-03-15T00:00:00,2022,11.08
+2022,A,0,Repository: ILO-STATISTICS - Micro data processing,HIES - National Survey on Household Living Conditions,SL_TLF_NEET,562,M,Y15T24,PT,2025-03-15T00:00:00,2022,8.75

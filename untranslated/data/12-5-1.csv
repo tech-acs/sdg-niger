@@ -1,0 +1,49 @@
+Year,OBS_STATUS,UNIT_MULT,SOURCE_DETAIL,SERIES,REF_AREA,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,COMMENT_OBS,Value
+2012,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,562,KG,2025-03-21T00:00:00,2019,,0.48599
+2013,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,562,KG,2025-03-21T00:00:00,2019,,0.48381
+2014,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,562,KG,2025-03-21T00:00:00,2019,,0.48181
+2015,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,562,KG,2025-03-21T00:00:00,2019,,0.47964
+2016,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,562,KG,2025-03-21T00:00:00,2019,,0.47686
+2017,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,562,KG,2025-03-21T00:00:00,2019,,0.4747
+2018,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,562,KG,2025-03-21T00:00:00,2019,,0.47117
+2019,A,0,"UN Statistics Division, Country Files from the UNSD/UNEP data collection on environment statistics (available at: https://unstats.un.org/unsd/envstats/country_files) - UNSD/UNEP Questionnaire",EN_EWT_RCYPCAP,562,KG,2025-03-21T00:00:00,2019,,0.46736
+2012,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_EWT_RCYV,562,T,2025-03-25T00:00:00,2019,,8725.68989
+2013,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_EWT_RCYV,562,T,2025-03-25T00:00:00,2019,,9024.62959
+2014,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_EWT_RCYV,562,T,2025-03-25T00:00:00,2019,,9333.68015
+2015,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_EWT_RCYV,562,T,2025-03-25T00:00:00,2019,,9654.19006
+2016,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_EWT_RCYV,562,T,2025-03-25T00:00:00,2019,,9976.63975
+2017,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_EWT_RCYV,562,T,2025-03-25T00:00:00,2019,,10319.06033
+2018,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_EWT_RCYV,562,T,2025-03-25T00:00:00,2019,,10637.72964
+2019,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_EWT_RCYV,562,T,2025-03-25T00:00:00,2019,,10956.41041
+2000,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYR,562,PT,2025-03-21T00:00:00,2005,"Includes recycling, incineration and landfill only.",5.0
+2001,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYR,562,PT,2025-03-21T00:00:00,2005,"Includes recycling, incineration and landfill only.",5.0
+2002,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYR,562,PT,2025-03-21T00:00:00,2005,"Includes recycling, incineration and landfill only.",5.0
+2003,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYR,562,PT,2025-03-21T00:00:00,2005,"Includes recycling, incineration and landfill only.",5.0
+2004,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYR,562,PT,2025-03-21T00:00:00,2005,"Includes recycling, incineration and landfill only.",5.0
+2005,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYR,562,PT,2025-03-21T00:00:00,2005,"Includes recycling, incineration and landfill only.",5.0
+2000,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYV,562,T,2025-03-21T00:00:00,2005,,274750.0
+2001,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYV,562,T,2025-03-21T00:00:00,2005,,338750.0
+2002,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYV,562,T,2025-03-21T00:00:00,2005,,348250.0
+2003,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYV,562,T,2025-03-21T00:00:00,2005,,345000.0
+2004,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYV,562,T,2025-03-21T00:00:00,2005,,361250.0
+2005,A,0,"Directeur des Statistiques
+Ministère de l'Hydraulique, de l'Assainissement et de l'Environnement",EN_MWT_RCYV,562,T,2025-03-21T00:00:00,2005,,390000.0

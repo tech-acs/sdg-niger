@@ -1,0 +1,9 @@
+Year,OBS_STATUS,UNIT_MULT,COMMENT_OBS,SOURCE_DETAIL,SERIES,REF_AREA,INCOME_WEALTH_QUANTILE,UNIT_MEASURE,DATA_LAST_UPDATE,TIME_DETAIL,Value
+1992,A,0,Based on data from EHCVM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,562,B50,PT,2025-08-11T00:00:00,2021,11.1
+1994,A,0,Based on data from EHCVM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,562,B50,PT,2025-08-11T00:00:00,2021,15.1
+2005,A,0,Based on data from EHCVM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,562,B50,PT,2025-08-11T00:00:00,2021,13.1
+2007,A,0,Based on data from EHCVM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,562,B50,PT,2025-08-11T00:00:00,2021,7.2
+2011,A,0,Based on data from EHCVM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,562,B50,PT,2025-08-11T00:00:00,2021,5.6
+2014,A,0,Based on data from EHCVM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,562,B50,PT,2025-08-11T00:00:00,2021,8.5
+2018,A,0,Based on data from EHCVM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,562,B50,PT,2025-08-11T00:00:00,2021,7.9
+2021,A,0,Based on data from EHCVM. Estimated from unit-record consumption data.,World Bank's Poverty and Inequality Platform,SI_POV_50MI,562,B50,PT,2025-08-11T00:00:00,2021,4.9
